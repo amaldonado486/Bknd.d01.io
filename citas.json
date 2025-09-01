@@ -1,0 +1,37 @@
+[
+  {
+    "nombre": "Benito",
+    "edad": "2años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "vomitos"
+  },
+  {
+    "nombre": "Julieta",
+    "edad": "1 año",
+    "animal": "perro",
+    "color": "amarillo",
+    "enfermedad": "moquillo"
+  },
+  {
+    "nombre": "Albi",
+    "edad": "10 años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "berrugas"
+  },
+  {
+    "nombre": "Tesla",
+    "edad": "12 años",
+    "animal": "perro",
+    "color": "cafe oscuro",
+    "enfermedad": "ceguera, vomitos, dolor"
+  },
+  {
+    "nombre": "cachupin",
+    "edad": "3",
+    "animal": "perro",
+    "color": "rata",
+    "enfermedad": "gris"
+  }
+]
